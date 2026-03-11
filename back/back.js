@@ -1,8 +1,10 @@
 import React from 'react'
 
 const back = () => {
-  return (
-    <div>back</div>
+  return (<>
+    <div>backtext bahj</div>
+    <h1>text men two</h1>
+    </>
   )
 }
 

@@ -2,7 +2,10 @@ import React from 'react'
 
 const text = () => {
   return (
-    <div>text</div>
+  <> <div>text
+    <h1>text men two</h1>
+  </div>
+  </>
   )
 }
 
